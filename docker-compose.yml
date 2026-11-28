@@ -44,7 +44,7 @@ services:
       - "traefik.http.routers.gitea-router.service=gitea"
 
   db:
-    image: docker.io/library/postgres:14
+    image: docker.io/library/postgres:14@sha256:c0e9c0e9bac7e4c1834b698217a03ee5c708de30d313c84a506972de0e24b059
     restart: always
     environment:
       - POSTGRES_DB=${DB_NAME}
