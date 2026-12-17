@@ -2,3 +2,4 @@
 !*.template
 !.gitignore
 postgres/
+backups/
